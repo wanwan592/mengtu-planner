@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mengtu-planner/static/css/main.be662fe2.css",
+    "main.js": "/mengtu-planner/static/js/main.b2a89da5.js",
+    "index.html": "/mengtu-planner/index.html",
+    "main.be662fe2.css.map": "/mengtu-planner/static/css/main.be662fe2.css.map",
+    "main.b2a89da5.js.map": "/mengtu-planner/static/js/main.b2a89da5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.be662fe2.css",
+    "static/js/main.b2a89da5.js"
+  ]
+}
